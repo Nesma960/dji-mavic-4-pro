@@ -1,0 +1,142 @@
+@media (max-width: 576px) {
+  .inner {
+    .navbar-section {
+      .container {
+        width: 90%;
+        .nav-links {
+          ul {
+            display: none !important;
+          }
+        }
+      }
+    }
+  }
+  .hero-section {
+    .container {
+      width: 90%;
+      .hero-image {
+        width: 100%;
+      }
+      .hero-content {
+        display: none;
+      }
+    }
+  }
+  .rating-section {
+    .container {
+      .rating-table {
+        overflow: auto;
+        tbody,
+        thead {
+          th,
+          td {
+            min-width: 150px;
+          }
+        }
+      }
+    }
+  }
+  .customer-reviews {
+    .container {
+      width: 90%;
+
+      .main-title {
+        text-align: center;
+      }
+      .reviews {
+        flex-direction: column;
+        .left-review {
+          width: 100%;
+          position: static;
+        }
+        .right-review {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+/* *************************** */
+@media (min-width: 577px) and (max-width: 768px) {
+  .navbar-section {
+    .container {
+      width: 90%;
+      .nav-links {
+        ul {
+          display: none !important;
+        }
+      }
+    }
+  }
+  .hero-section {
+    .container {
+      width: 90%;
+      .hero-image {
+        width: 100%;
+      }
+      .hero-content {
+        display: none;
+      }
+    }
+  }
+    .customer-reviews {
+    .container {
+      width: 90%;
+      .main-title {
+        text-align: center;
+      }
+      .reviews {
+        flex-direction: column;
+        .left-review {
+          width: 100%;
+          position: static;
+        }
+        .right-review {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+/* **************************** */
+@media (max-width: 1024px) {
+  .navbar-section {
+    .container {
+      width: 90%;
+      .nav-links {
+        ul {
+          display: none !important;
+        }
+      }
+    }
+  }
+  .hero-section {
+    .container {
+      width: 90%;
+      .hero-image {
+        width: 100%;
+      }
+      .hero-content {
+        display: none;
+      }
+    }
+  }
+   .container {
+      width: 90%;
+
+      .main-title {
+        text-align: center;
+      }
+      .reviews {
+        flex-direction: column;
+        .left-review {
+          width: 100%;
+          position: static;
+        }
+        .right-review {
+          width: 100%;
+        }
+      }
+    }
+}
+/* ***************************** */
